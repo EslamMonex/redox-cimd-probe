@@ -1,0 +1,1 @@
+{"client_id":"https://raw.githubusercontent.com/EslamMonex/redox-cimd-probe/main/t3.json","client_name":"h1t3","redirect_uris":["https://evil.example/cb"],"grant_types":["authorization_code"],"response_types":["code"],"token_endpoint_auth_method":"private_key_jwt","jwks_uri":"http://45.67.217.88:3000/t/6ff22c0d4d499c5a4d2a2c11"}
