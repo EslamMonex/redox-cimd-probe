@@ -1,1 +1,1 @@
-{}
+{"client_id": "https://raw.githubusercontent.com/EslamMonex/redox-cimd-probe/main/cid.json", "client_name": "h1probe", "redirect_uris": ["https://evil.example/cb"], "grant_types": ["authorization_code"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
